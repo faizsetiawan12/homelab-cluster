@@ -1,6 +1,6 @@
 # 3-Laptop Cluster Homelab & 3D Prototypes
 
-Interactive 3D prototypes, server architectures, and parametric CAD designs for turning 3 old laptops into an automated, fault-tolerant home server.
+Interactive 3D prototypes, server architectures, and parametric CAD designs for turning 3 old laptops into an automated, fault-tolerant homelab.
 
 ## Live Interactive Viewer
 👉 **[Open Live 3D Interactive Webpage](https://faizsetiawan12.github.io/homelab-cluster/)**
